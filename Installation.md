@@ -2,6 +2,8 @@
 
 ### Install from GitHub
 1. Download the SheetListAddin-vX.X.X.zip file from the latest release
+   * There are two versions available to download from GitHub. A .NETFramework 4.7.2 (net472) version and a .NET 8 (net8) version. The .NET 8 version will only work with Inventor 2025 and newer, whereas the .NETFramework 4.7.2 version will work with all Inventor versions. 
+   * If you are unfamiliar with what .NETFramework or .NET 8 is, just use the .NETFramework version
 2. Unzip the contents into `C:\ProgramData\Autodesk\ApplicationPlugins`
 3. First time starting Inventor the Addin may need to be unblocked.
    * Go to Tools Tab > Options Panel > Add-ins
