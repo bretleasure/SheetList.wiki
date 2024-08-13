@@ -1,5 +1,3 @@
-# Configuring the Addin using the Configure Window
-
 The Configure Window can be opened by clicking the Configure button in the Sheet List Ribbon Panel in the Annotate Tab of the Ribbon
 
 ## Customizing Columns
