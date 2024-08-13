@@ -1,6 +1,6 @@
 # Extension Methods
 
-Creating or updating a Sheet List can be done by using the extension methods on the `Sheet` and `DrawingDocument` objects.
+A Sheet List can be created or updated by using the extension methods available on the `Sheet` and `DrawingDocument` objects.
 
 ## `Sheet`
 
