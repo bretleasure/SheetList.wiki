@@ -1,5 +1,6 @@
 # Extension Methods
-Extension methods have been added to the `Sheet` and `DrawingDocument` types to create and update a Sheet List.
+
+Creating or updating a Sheet List can be done by using the extension methods on the `Sheet` and `DrawingDocument` objects.
 
 ## `Sheet`
 
@@ -52,7 +53,9 @@ Customizations are made by passing in `SheetListSettings` into the `CreateSheetL
 ```csharp
 var dwgDoc = (DrawingDocument)inventorApp.Documents.Open(@"C:\Work\MyDrawing.idw");
 
-dwgDoc.ActiveSheet.CreateSheetList();
+var position = inventorApp.TransientGeometry.CreatePoint2d(0, 0);
+
+dwgDoc.ActiveSheet.CreateSheetList(position);
 ```
 
 ## iLogic
@@ -63,5 +66,8 @@ Imports SheetList
 Dim dwgDoc As DrawingDocument
 dwgDoc = ThisDoc.Document
 
-dwgDoc.ActiveSheet.CreateSheetList()
+Dim position As Point2d
+position = ThisApp.TransientGeometry.CreatePoint2d(0, 0)
+
+dwgDoc.ActiveSheet.CreateSheetList(position)
 ```
