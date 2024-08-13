@@ -1,3 +1,5 @@
+An API for the Addin allows creating and updating Sheet Lists from code instead of having to use the Addin's UI buttons. This can be from either iLogic or an external application. If using the API from an external application, the [SheetList NuGet package](https://www.nuget.org/packages/SheetList) will need to be referenced in your project in order to use the Extension Methods for creating and updating Sheet Lists.
+
 # Extension Methods
 
 A Sheet List can be created or updated by using the extension methods available on the `Sheet` and `DrawingDocument` objects.
