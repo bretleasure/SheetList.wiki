@@ -26,7 +26,7 @@ This window has three main sections:
 3. Selected Properties - this contains the properties that have been selected to be included in the Sheet List table
 
 > [!IMPORTANT]
-> To use properties from the Sheet Document. The active sheet of the drawing MUST contain a view of the model that includes the desired property. 
+> To use properties from the Sheet Document. The active sheet of the drawing MUST contain a view of the model that includes the desired property while customizing the table columns. 
 
 To add a property to the table, select it in the Properties box and click the `Add >>` button. It will then show in the Selected Properties box. The `<< Remove` button can be used to remove properties from being included in the table.
 
